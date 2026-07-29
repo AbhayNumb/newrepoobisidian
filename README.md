@@ -1,0 +1,3 @@
+# newrepoobisidian
+
+Obsidian vault.
